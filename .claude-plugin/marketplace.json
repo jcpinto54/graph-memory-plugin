@@ -1,0 +1,11 @@
+{
+  "name": "graph-memory",
+  "owner": { "name": "João Castro Pinto" },
+  "plugins": [
+    {
+      "name": "graph-memory",
+      "source": "./",
+      "description": "Long-term personal memory in a Graphiti knowledge graph (skill + MCP connection)."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "memory": {
+    "type": "http",
+    "url": "${GRAPH_MEMORY_URL:-https://vmi3121632.tail1ad4d2.ts.net:8444/mcp}"
+  }
+}
