@@ -8,7 +8,9 @@ knowledge graph. One install brings both the skill and the connection to the mem
     claude plugin marketplace add jcpinto54/graph-memory-plugin
     claude plugin install graph-memory@graph-memory
 
-Restart open sessions afterwards.
+Restart open sessions, then sign in once per machine:
+
+    claude mcp login plugin:graph-memory:memory
 
 ## What is in it
 
@@ -16,7 +18,7 @@ Restart open sessions afterwards.
   record a change so the old fact ends, and what never goes in. It follows the Agent Skills
   format, so any harness that reads skills can use it.
 - `.mcp.json` connects to a stock Graphiti MCP server. The default address is the author's own
-  server on a private Tailscale network, so it works only on the author's devices.
+  server, which asks for a GitHub sign-in and accepts only the author's account.
 
 ## Using your own server
 
