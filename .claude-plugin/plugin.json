@@ -1,6 +1,6 @@
 {
   "name": "graph-memory",
-  "version": "0.7.1",
+  "version": "0.8.0",
   "description": "Long-term personal memory in a Graphiti knowledge graph: a skill that says how to recall, save and update facts, plus the connection to the Graphiti MCP server that holds the graph.",
   "author": {
     "name": "João Castro Pinto"

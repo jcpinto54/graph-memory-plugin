@@ -56,8 +56,9 @@ when, and the exact words of a short text that matters.
 - **Say what each thing is** the first time, with one of these words: person, organization
   (a company, an office, a team, a section of a larger body), project, task, document (a
   contract, a policy, an invoice, a report, a slide), event (a meeting, an appointment, a
-  trip), place (a town, an address, a room), or object (a product, a car, a software system, a
-  repository, a website). Put it in its own short sentence: "Helvetia is an organization, the
+  trip), place (a town, an address, a room), object (a product, a car, a software system, a
+  repository, a website), decision (a choice made, proposed, put off or rejected; say which),
+  or finding (something learned from a source; say who said it and how sure it is). Put it in its own short sentence: "Helvetia is an organization, the
   home insurer." "Ana Sousa is a person, the accountant at Contas Lda." "The lease is a
   document, the contract with the landlord." "Sage is an object, the accounting software."
   The word is what gives the entity its type; without it a team is easily stored as a project
@@ -96,7 +97,8 @@ when, and the exact words of a short text that matters.
   > RQ-48213", "Sage"). Never add an owner, a place, a date or a description to a name, and
   > never expand an abbreviation. The same name in two sentences is the same entity. Give each
   > entity the type the text states for it ("is a person", "is an organization", "is a
-  > project", "is a task", "is a document", "is an event", "is a place", "is an object").
+  > project", "is a task", "is a document", "is an event", "is a place", "is an object", "is a
+  > decision", "is a finding").
   > Software, websites, repositories and vehicles are Object, not Location. Do not create an
   > entity for the email, message or note the information came from.
 
@@ -146,6 +148,25 @@ who it was with, where it stood) must be in your new text, in the past tense wit
 
 If you are not sure a fact is replaced, leave it and make the new sentence explicit; a
 doubtful deletion is worse than a stale fact that the dates can still sort out.
+
+## When you are not sure
+
+Never save a guess as a fact, and never leave the doubt out silently. Save what is certain with
+`add_memory`, and put the doubtful part to the user with `ask_user_later`, as one question they can
+answer with Yes or No. They answer in their own time, and the answer is saved for you. Ask when:
+
+- a source is ambiguous, or two sources disagree
+- you cannot tell whether two names are the same person or thing
+- a fact is your own conclusion and nobody said it
+- you do not know whether something is still true
+
+Write the question so it makes sense alone, weeks later: "Is Ana Sousa the accountant of Contas
+Lda?" Give the sentence to save for Yes, and for No if a No teaches something. One doubt per
+question, and only doubts that matter; do not ask what the memory or the source already answers.
+
+When the user wants to clean up or check the memory, call `get_open_questions`, ask them one
+question at a time in plain words, and pass each answer to `answer_question`. Only the user
+answers: never decide for them. If these tools are missing, ask in the conversation instead.
 
 ## Secrets never go in
 
